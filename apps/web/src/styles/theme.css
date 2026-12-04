@@ -11,10 +11,10 @@
   --color-text-muted: #6b7080;
   --color-border: #d9dce5;
   --color-danger: #d93025;
-
+ 
   /* Dodawanie fontów */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
-
+   
   /* Dodawanie tekstu */
   --text-h1: 2.5rem; /* 40px */
   --text-h1--line-heigth: 1.2; /* 120% */
@@ -26,5 +26,5 @@
   --shadow-card: 0 4px 16px 0 rgb(0 0 0 / 0.08);
 
   /* Szerokość i dopasowania */
-  --container-app: 1280px;
+  --min-layout: 735px;
 }
