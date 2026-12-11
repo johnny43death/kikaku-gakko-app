@@ -1,3 +1,11 @@
 @theme {
-    /* zmienne */
+  /* Zaokrąglenia */
+  --radius-card: 8px;
+  --radius-button: 8px;
+
+  /* Cienie */
+  --shadow-button: 2px 1px 4px 0 rgb(0 0 0 / 0.25);
+
+  /* Maksymalna szerokość treści */
+  --container-app: 73.4375rem;
 }
