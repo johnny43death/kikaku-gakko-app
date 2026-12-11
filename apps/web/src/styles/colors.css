@@ -1,0 +1,38 @@
+/* Własne tokeny Tailwinda – np. `--color-primary` daje klasy bg-primary, text-primary itd. */
+@theme {
+  /* Dodawanie kolorów */
+  /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
+  --color-red-bold-border: #C94A4F;
+  --color-white-bg:#F2F3F8;
+  --color-gakko-sidebar-red:#ED1D23;
+  --color-gakko-sidebar-icons:#A3A3A3;
+  --color-gakko-sidebar-text:#8D92AA;
+  --color-main-text:#322853;
+  --color-gakko-sidebar-bg:#FFFFFF;
+
+  /* Dodawanie fontów */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
+  --font-sans: "Poppins";
+
+  /* Dodawanie tekstu */
+  --text-h1: 2.5rem; /* 40px */
+  --text-h1--line-height: 1.2; /* 120% */
+  --text-h1--font-weight: 700;
+  --text-h1--letter-spacing: -0.02em; /* -2% */
+
+  /* Promienie i cienie */
+  --radius-card: 16px;
+  --shadow-card: 0 4px 16px 0 rgb(0 0 0 / 0.08);
+
+  /* Szerokość i dopasowania */
+  --container-app: 1280px;
+
+  /* Paddingi */
+  --post-hori-padding: 30px;
+  --post-vert-padding: 20px;
+  --tag-hori-padding: 14px;
+  --tag-vert-padding: 4px;
+  --expand-padding: 4px;
+  --big-button-vert-padding: 12px;
+  --section-vert-down-padding: 10px;
+}
