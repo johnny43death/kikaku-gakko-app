@@ -1,3 +1,13 @@
 @layer base {
-  /* style */
+  body {
+    @apply --color-white-bg --font-sans
+  }
+
+  redbutton {
+    @apply --radius-button --shadow-button --color-red-bold-border --color-white-bg
+  }
+
+  whitebutton {
+    @apply --radius-button --shadow-button --color-white-bg --color-red-bold-border
+  }
 }

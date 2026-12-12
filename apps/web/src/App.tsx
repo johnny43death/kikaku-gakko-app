@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Button } from './components/ui/Button'
+import { TokensGallery } from './components/TokensGallery'
 
 function App() {
   const [count, setCount] = useState(0)
