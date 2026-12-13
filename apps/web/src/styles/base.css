@@ -1,3 +1,51 @@
 @layer base {
-  /* style */
+  body {
+    @apply bg-white-bg font-sans;
+  }
+
+  .redbutton {
+    @apply rounded-button shadow-button border-red-bold-border border 
+    bg-red-bold-border 
+    text-white-bg text-label-16 text-label-16--font-weight;
+  }
+
+  .redbutton-alt {
+    @apply text-label-18 text-label-18--font-weight;
+  }
+
+  .whitebutton {
+    @apply rounded-button shadow-button border-red-bold-border border 
+    bg-white-bg 
+    text-red-bold-border text-label-16 text-label-16--font-weight;
+  }
+
+  .whitebutton-alt {
+    @apply text-label-18 text-label-18--font-weight;
+  }
+
+  .tag {
+    @apply rounded-button border-red-bold-border border 
+    bg-white-bg 
+    text-red-bold-border text-label-12 text-label-12--font-weight;
+  }
+
+  .p_title {
+    @apply text-red-bold-border text-heading-kikaku text-heading-kikaku--font-weight;
+  }
+
+  .p_option {
+    @apply text-main-text text-heading-bar text-heading-bar--font-weight;
+  }
+
+  .p_divider {
+    @apply text-gakko-sidebar-icons text-heading-bar text-heading-bar--font-weight;
+  }
+
+  .post_title {
+    @apply text-red-bold-border text-heading-post-title text-heading-post-title--font-weight;
+  }
+
+  .post_content {
+    @apply text-gakko-sidebar-icons text-body-12 text-body-12--font-weight;
+  }
 }

@@ -2,14 +2,11 @@
 @theme {
   /* Dodawanie kolorów */
   /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
-  --color-primary: #2851f7;
-  --color-primary-hover: #1f40d1;
-  --color-on-primary: #ffffff;
-  --color-background: #f5f6fa;
-  --color-surface: #ffffff;
-  --color-text: #1b1d24;
-  --color-text-muted: #6b7080;
-  --color-border: #d9dce5;
-  --color-danger: #d93025;
   --color-red-bold-border: #c94a4f;
+  --color-white-bg: #f2f3f8;
+  --color-gakko-sidebar-red: #ed1d23;
+  --color-gakko-sidebar-icons: #a3a3a3;
+  --color-gakko-sidebar-text: #8d92aa;
+  --color-main-text: #322853;
+  --color-gakko-sidebar-bg: #ffffff;
 }
