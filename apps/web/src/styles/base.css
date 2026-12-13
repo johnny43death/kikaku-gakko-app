@@ -1,13 +1,23 @@
 @layer base {
   body {
-    @apply --color-white-bg --font-sans
+    @apply bg-white-bg font-sans;
   }
 
-  redbutton {
-    @apply --radius-button --shadow-button --color-red-bold-border --color-white-bg
+  .redbutton {
+    @apply rounded-button shadow-button border-red-bold-border border 
+    bg-red-bold-border 
+    text-white-bg text-label-16;
   }
 
-  whitebutton {
-    @apply --radius-button --shadow-button --color-white-bg --color-red-bold-border
+  .whitebutton {
+    @apply rounded-button shadow-button border-red-bold-border border 
+    bg-white-bg 
+    text-red-bold-border text-label-18;
+  }
+
+  .tag {
+    @apply rounded-button border-red-bold-border border 
+    bg-white-bg 
+    text-red-bold-border text-label-12;
   }
 }

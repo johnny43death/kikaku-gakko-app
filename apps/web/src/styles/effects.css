@@ -8,4 +8,7 @@
 
   /* Maksymalna szerokość treści */
   --container-app: 73.4375rem;
+
+  /* Krawędzie */
+  --border: 1px;
 }
