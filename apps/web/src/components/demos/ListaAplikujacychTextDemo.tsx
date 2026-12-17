@@ -1,3 +1,5 @@
+import { ListaAplikujacychText } from '../ui/ListaAplikujacychText'
+
 export function ListaAplikujacychTextDemo() {
-  return <p>lista-aplikujących-text - text - w trakcie</p>
+  return <ListaAplikujacychText />
 }
