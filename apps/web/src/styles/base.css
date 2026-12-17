@@ -4,9 +4,7 @@
   }
 
   .redbutton {
-    @apply rounded-button shadow-button border-red-bold-border border 
-    bg-red-bold-border 
-    text-white-bg text-label-16 text-label-16--font-weight;
+    @apply rounded-button shadow-button border-red-bold-border border bg-red-bold-border text-white-bg text-label-16 text-label-16--font-weight;
   }
 
   .redbutton-alt {
@@ -14,9 +12,7 @@
   }
 
   .whitebutton {
-    @apply rounded-button shadow-button border-red-bold-border border 
-    bg-white-bg 
-    text-red-bold-border text-label-16 text-label-16--font-weight;
+    @apply rounded-button shadow-button border-red-bold-border border bg-white-bg text-red-bold-border text-label-16 text-label-16--font-weight;
   }
 
   .whitebutton-alt {
@@ -24,9 +20,7 @@
   }
 
   .tag {
-    @apply rounded-button border-red-bold-border border 
-    bg-white-bg 
-    text-red-bold-border text-label-12 text-label-12--font-weight;
+    @apply rounded-button border-red-bold-border border bg-white-bg text-red-bold-border text-label-12 text-label-12--font-weight;
   }
 
   .p_title {

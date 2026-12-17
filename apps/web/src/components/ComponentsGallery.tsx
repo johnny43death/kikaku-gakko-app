@@ -3,7 +3,6 @@ import { ListaAplikujacychTextDemo } from './demos/ListaAplikujacychTextDemo'
 import { MojePostyTextDemo } from './demos/MojePostyTextDemo'
 import { MojProfilTextDemo } from './demos/MojProfilTextDemo'
 
-
 export function ComponentsGallery() {
   return (
     <section className='flex flex-col gap-8 p-8'>
