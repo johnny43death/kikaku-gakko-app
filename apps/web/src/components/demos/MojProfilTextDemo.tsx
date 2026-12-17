@@ -1,3 +1,5 @@
+import { MojProfilText } from '../ui/MojProfilText'
+
 export function MojProfilTextDemo() {
-  return <p> mój-profil-text - text - w trakcie</p>
+  return <MojProfilText>mój profil</MojProfilText>
 }
