@@ -3,7 +3,7 @@ import type { ComponentProps } from 'react'
 export function ListaAplikujacychButton({
   children = 'Lista aplikujących',
   type = 'button',
-  className = '',
+  className = 'redbutton',
   ...props
 }: ComponentProps<'button'>) {
   return (
