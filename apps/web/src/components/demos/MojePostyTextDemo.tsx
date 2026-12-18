@@ -1,3 +1,11 @@
+import { MojePostyText } from '../ui/MojePostyText'
+
 export function MojePostyTextDemo() {
-  return <p> moje-posty-text - text - w trakcie</p>
+  return (
+    <div className='flex flex-wrap items-center gap-4'>
+      <MojePostyText>Moje ogłoszenia</MojePostyText>
+      <MojePostyText tone='disabled'>Moje ogłoszenia</MojePostyText>
+      <MojePostyText tone='button'>Moje ogłoszenia</MojePostyText>
+    </div>
+  )
 }
