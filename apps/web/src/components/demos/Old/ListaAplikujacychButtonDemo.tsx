@@ -1,4 +1,4 @@
-import { ListaAplikujacychButton } from '../ui/ListaAplikujacychButton'
+import { ListaAplikujacychButton } from '../../ui/Old/ListaAplikujacychButton'
 
 export function ListaAplikujacychButtonDemo() {
   return (

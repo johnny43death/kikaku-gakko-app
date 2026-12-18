@@ -1,4 +1,4 @@
-import { Button } from './ui/Button'
+// import { Button } from './ui/Button'
 
 export function TokensGallery() {
   return (
@@ -11,9 +11,9 @@ export function TokensGallery() {
         Akapit opisujący zawartość posta, co chcemy zakomunikować w ogłoszeniu, kogo poszukujemy do
         projektu
       </p>
-      <Button className='tag'>Potężny tag na post</Button>
+      {/* <Button className='tag'>Potężny tag na post</Button>
       <Button className='redbutton'>Potężny przycisk</Button>
-      <Button className='whitebutton'>Potężny przycisk ale biały</Button>
+      <Button className='whitebutton'>Potężny przycisk ale biały</Button>*/}
     </section>
   )
 }

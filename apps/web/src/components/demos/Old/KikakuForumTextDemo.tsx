@@ -1,4 +1,4 @@
-import { KikakuForumText } from '../ui/KikakuForumText'
+import { KikakuForumText } from '../../ui/Old/KikakuForumText'
 
 export function KikakuForumTextDemo() {
   return (

@@ -1,5 +1,5 @@
-import { ListaAplikujacychText } from '../ui/ListaAplikujacychText'
-import { ListaAplikujacychButtonDemo } from './ListaAplikujacychButtonDemo'
+import { ListaAplikujacychText } from '../../ui/Old/ListaAplikujacychText'
+import { ListaAplikujacychButtonDemo } from '../../demos/Old/ListaAplikujacychButtonDemo'
 
 export function ListaAplikujacychTextDemo() {
   return (

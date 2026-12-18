@@ -1,4 +1,4 @@
-import { MojePostyText } from '../ui/MojePostyText'
+import { MojePostyText } from '../../ui/Old/MojePostyText'
 
 export function MojePostyTextDemo() {
   return (
